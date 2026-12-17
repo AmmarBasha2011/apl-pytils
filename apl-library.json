@@ -1,0 +1,20 @@
+{
+  "name": "pytils",
+  "package": "pytils",
+  "version": "1.0.0",
+  "title": "مكتبة pytils للغة APL",
+  "description": "مكتبة pytils للغة APL. كلمات عربية للغة APL تلف حزمة pytils.",
+  "entry": "pytils_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytils"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytils"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytils"
+}
