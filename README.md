@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة pytils للغة APL
 
 مكتبة pytils للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pytils`.
